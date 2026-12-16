@@ -154,3 +154,18 @@ if(aromaGame){
  if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;}).observe(document.querySelector('.hero'));
  setTimeout(function(){s.forEach(function(im){im.loading='eager';});},2500);
 })();
+
+/* Formulaire privatisation : e-mail propre (objet + corps lisibles) */
+(function(){
+  var f=document.querySelector('.event-form');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var g=function(n){var el=f.elements[n];return el?el.value.trim():''};
+    var subject='Demande de privatisation – Le P’tit Cru';
+    var body='Bonjour,\r\n\r\nJe souhaite privatiser le P’tit Cru.\r\n\r\n'+
+      'Nom : '+g('Nom')+'\r\nE-mail : '+g('Email')+'\r\n\r\n'+
+      'Mon projet :\r\n'+g('Message')+'\r\n\r\nMerci de me recontacter.\r\n\r\nCordialement,\r\n'+g('Nom');
+    window.location.href='mailto:lpc.annecy@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  });
+})();
