@@ -380,3 +380,22 @@ h1,h2,h3,h4{text-wrap:balance}
 .people-grid .claire-crop{overflow:hidden}
 .people-grid .claire-crop img{display:block;object-position:center 10%!important}
 }
+/* Desktop/tablet: past-events heading stacked; two equal portrait cards under the intro */
+.past-heading{display:block!important}
+.past-heading>p{margin-top:10px}
+.past-card{transform:none!important}
+@media(min-width:761px){
+#ateliers.atelier-feature{display:grid;grid-template-columns:1fr 1.1fr;column-gap:9%;align-items:stretch;padding-bottom:65px}
+#ateliers>.atelier-intro{grid-column:1/-1}
+#ateliers .next-mini,#ateliers .aroma-game{grid-row:2;width:100%;max-width:340px;box-sizing:border-box;margin:40px 0 0;justify-self:start;border-radius:18px}
+#ateliers .next-mini{grid-column:1;flex-direction:column;align-items:stretch;gap:0;padding:18px}
+#ateliers .next-mini>img{flex:none;width:100%;height:170px;aspect-ratio:auto;object-position:center 40%;border-radius:12px}
+#ateliers .nm-copy{padding:18px 4px 4px;display:flex;flex-direction:column;flex:1}
+#ateliers .nm-copy .nm-button{margin-top:auto;align-self:flex-start}
+#ateliers .aroma-game{grid-column:2;display:flex;flex-direction:column;gap:12px;padding:22px 20px}
+#ateliers .aroma-game h3{font-size:26px;margin:0 0 4px}
+#ateliers .aroma-play{margin-top:4px}
+#ateliers .aroma-choices{flex-direction:column;align-items:stretch;gap:8px}
+#ateliers .aroma-choices button{width:100%;text-align:left}
+}
+.past-cards{align-items:flex-start}
