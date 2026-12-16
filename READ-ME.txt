@@ -1,0 +1,5 @@
+Open index.html in your browser to view the homepage.
+Edit the .html files in a text editor.
+Keep the assets folder, CSS and JavaScript files together with the HTML.
+menu.css styles the menu pages; style.css styles the homepage.
+Fonts and the Zenchef booking widget require an internet connection.

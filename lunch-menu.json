@@ -1,0 +1,64 @@
+{
+  "source": "IMG_9412 2.jpg",
+  "categories": [
+    {
+      "category": "Entrées",
+      "items": [
+        {
+          "name": "Velouté de potimarron",
+          "price": 9,
+          "note": "Végétarien"
+        },
+        {
+          "name": "Cassolette de champignons et œuf mollet",
+          "price": 10,
+          "note": "Végétarien · contient de l’œuf"
+        },
+        {
+          "name": "Assortiment de charcuterie",
+          "price": 12
+        },
+        {
+          "name": "Pâté en croûte bressan",
+          "price": 16
+        }
+      ]
+    },
+    {
+      "category": "Plats",
+      "items": [
+        {
+          "name": "Gratin de spätzles aux champignons",
+          "price": 14,
+          "note": "Végétarien"
+        },
+        {
+          "name": "Poulet-curry de légumes",
+          "price": 18,
+          "note": "Option végétarienne : curry de légumes, 15 €"
+        },
+        {
+          "name": "Tartine de pulled pork",
+          "price": 16
+        }
+      ]
+    },
+    {
+      "category": "Sucré / Salé",
+      "items": [
+        {
+          "name": "Assortiment de fromages (Les Frox)",
+          "price": 10
+        },
+        {
+          "name": "La brioche perdue du P’tit Cru",
+          "price": 12
+        },
+        {
+          "name": "La mousse au chocolat",
+          "price": 8
+        }
+      ]
+    }
+  ]
+}
