@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.leptitcru-annecy.fr/sitemap.xml
+Sitemap: https://www.leptitcruannecy.fr/sitemap.xml
