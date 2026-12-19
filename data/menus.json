@@ -785,6 +785,10 @@
           "detail": "2025 · AOP · Bio"
         },
         {
+          "name": "Muscadet Cuvée Le Verger — Domaine Luneau-Papin",
+          "detail": "2025 · AOP · Bio"
+        },
+        {
           "name": "Le Chenin Touraine Azay-le-Rideau — Domaine Haut Baigneux",
           "detail": "2025 · AOC · Bio"
         },
@@ -1037,6 +1041,10 @@
       "source": "9660",
       "items": [
         {
+          "name": "Mas Rouvier Cuvée A108, Costières de Nîmes",
+          "detail": "2025 · AOC"
+        },
+        {
           "name": "Chardonnay Origine — Cellier des Chartreux",
           "detail": "2024 · IGP"
         },
@@ -1111,6 +1119,10 @@
           "detail": "2025 · IGP · Bio"
         },
         {
+          "name": "Combarels — Domaine Cassagne et Vitailles",
+          "detail": "2025 · IGP"
+        },
+        {
           "name": "Les Creisses — Philippe Chesnelong",
           "detail": "2024 · IGP"
         },
@@ -1131,6 +1143,10 @@
         {
           "name": "Château L’Indécise Nuits Blanches",
           "detail": "2024 · AOC · Bio"
+        },
+        {
+          "name": "Sauternes — Château Pebayle du Hayot",
+          "detail": "2022 · AOC"
         }
       ]
     },
@@ -1164,6 +1180,10 @@
       "items": [
         {
           "name": "Arbois Chardonnay — Domaine Ratte",
+          "detail": "2023 · AOC · Bio"
+        },
+        {
+          "name": "Arbois Naturé (Savagnin) — Domaine Ratte",
           "detail": "2023 · AOC · Bio"
         }
       ]
