@@ -399,3 +399,13 @@ h1,h2,h3,h4{text-wrap:balance}
 #ateliers .aroma-choices button{width:100%;text-align:left}
 }
 .past-cards{align-items:flex-start}
+
+/* Bandeau bon cadeau (fêtes) */
+.hero .gift-band{position:absolute;left:0;right:0;bottom:0;z-index:4;padding:14px 5%}
+.gift-band{background:#213d49;color:#f5f0e7;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 24px;padding:18px 5%;text-align:center}
+.gift-band p{opacity:1!important;animation:none!important;transform:none!important;margin:0;font:500 clamp(21px,2.6vw,28px)/1.25 'Cormorant Garamond',serif;color:#f5f0e7}
+.gift-band a{display:inline-block;background:#f5f0e7;color:#213d49;border-radius:30px;padding:11px 22px;font:500 13px/1 'DM Sans',Arial,sans-serif;text-decoration:none;white-space:nowrap}
+.gift-band a:hover{background:#eadfca}
+.gift-eyebrow{margin:0 0 14px;font:500 12px/1 'DM Sans',Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+#ateliers .aroma-game{grid-column:1/-1;max-width:none;display:grid;grid-template-columns:1fr 1.1fr;gap:9%;align-items:start}
+@media(max-width:760px){#ateliers .aroma-game{grid-template-columns:1fr;gap:14px}}
