@@ -639,8 +639,12 @@
           "detail": "AOC"
         },
         {
-          "name": "A.R. Lenoble Rosé Terroirs",
-          "detail": "AOC"
+          "name": "Franck Pascal Reliance Brut Nature",
+          "detail": "AOC · Bio"
+        },
+        {
+          "name": "Franck Pascal Luminance Extra-Brut Blanc de Blancs",
+          "detail": "2019 · AOC · Bio"
         },
         {
           "name": "Deutz Brut Classic",
@@ -651,11 +655,11 @@
           "detail": "AOC · Bio"
         },
         {
-          "name": "Charles Heidsieck Brut Réserve",
+          "name": "M. Marcoult Hestia Extra-Brut",
           "detail": "AOC"
         },
         {
-          "name": "Charles Heidsieck Blanc de Blancs",
+          "name": "M. Marcoult B de Barbonne Extra-Brut Blanc de Blancs",
           "detail": "AOC"
         },
         {
@@ -672,10 +676,6 @@
         },
         {
           "name": "Ruinart Blanc de Blancs",
-          "detail": "AOC"
-        },
-        {
-          "name": "Pierre Trichet Blanc de Noirs « Caractère » 1er Cru",
           "detail": "AOC"
         },
         {
@@ -967,8 +967,8 @@
           "detail": "2024 · AOP"
         },
         {
-          "name": "Viré-Clessé Terroir de Pommetin — Domaine des Tourterelles",
-          "detail": "2023 · AOC"
+          "name": "Viré-Clessé En Long Champ — Domaine de la Verpaille",
+          "detail": "2025 · AOC · Bio"
         },
         {
           "name": "Pernand-Vergelesses Les Pins — Françoise André",
@@ -1067,10 +1067,6 @@
         {
           "name": "Saint-Joseph blanc Fragrance — François Grenier",
           "detail": "2025 · AOP"
-        },
-        {
-          "name": "Saint-Péray Les Châtaigniers — Gilles Robin",
-          "detail": "2023 · AOC"
         },
         {
           "name": "Condrieu — François Grenier",
@@ -1281,9 +1277,14 @@
           "detail": "2017 · AOP"
         },
         {
-          "name": "Mondeuse Les Armiquières — Domaine Vendange",
+          "name": "Améthyste — Domaine des Ardoisières",
+          "detail": "2022 · IGP · Bio"
+        },
+        {
+          "name": "Mondeuse Les Araignées — Domaine Vendange",
           "detail": "2022 · AOP",
-          "unavailable": true
+          "unavailable": true,
+          "availability_note": "Bientôt disponible"
         }
       ]
     },
@@ -1374,10 +1375,6 @@
           "detail": "2024 · AOP"
         },
         {
-          "name": "Saint-Amour Domaine le Côtoyons — Geoffray Bénat",
-          "detail": "2023 · AOC"
-        },
-        {
           "name": "Chiroubles Grille Midi — Domaine Steeve Charvet",
           "detail": "2023 · AOP"
         },
@@ -1387,10 +1384,6 @@
         },
         {
           "name": "Juliénas Cuvée Les Berthets — Domaine du Clos du Fief, Sylvain Tête",
-          "detail": "2023 · AOC"
-        },
-        {
-          "name": "Juliénas — Domaine du Clos du Fief, Sylvain Tête",
           "detail": "2023 · AOC"
         },
         {
@@ -1502,10 +1495,6 @@
           "detail": "2023 · AOC"
         },
         {
-          "name": "Pommard Les Vaumuriens — Domaine Françoise André",
-          "detail": "2022 · AOC · Bio"
-        },
-        {
           "name": "Pommard 1er Cru La Refène — Domaine Christian Bellang & Fils",
           "detail": "2023 · AOP"
         },
@@ -1580,10 +1569,6 @@
           "detail": "2022 · AOC"
         },
         {
-          "name": "Saint-Joseph — Domaine François Grenier",
-          "detail": "2024 · AOP"
-        },
-        {
           "name": "Saint-Joseph Silice — Jérôme Coursodon",
           "detail": "2023 · AOP"
         },
@@ -1640,6 +1625,10 @@
         {
           "name": "Petit Cru Pas Classé — Antoine Armanet",
           "detail": "2022 · IGP · Bio"
+        },
+        {
+          "name": "Mas Rouvier Cuvée A108, Costières de Nîmes",
+          "detail": "2024 · AOC"
         },
         {
           "name": "Vacqueyras — Domaine des Amouriers",
@@ -1708,6 +1697,10 @@
           "detail": "2025 · AOP"
         },
         {
+          "name": "Terrasses du Larzac De l’Ombre — Combarels",
+          "detail": "2025 · AOP"
+        },
+        {
           "name": "Amy Grenache & Syrah — Aubert & Mathieu",
           "detail": "2024 · IGP · Bio"
         },
@@ -1742,20 +1735,12 @@
       "source": "9669",
       "items": [
         {
-          "name": "La Navicelle — Domaine La Navicelle",
-          "detail": "2021 · AOP · Bio"
-        },
-        {
           "name": "Gardians — Domaine d’Éole",
           "detail": "2023 · Coteaux d’Aix-en-Provence · AOP · Bio"
         },
         {
           "name": "Château Pas du Cerf Marlise",
           "detail": "2014 · AOP"
-        },
-        {
-          "name": "Restanque de Pibarnon — Château de Pibarnon",
-          "detail": "2019 · Bandol · AOC"
         },
         {
           "name": "Château de Pibarnon",
@@ -1774,6 +1759,10 @@
         {
           "name": "Greenwich 43 N Madiran — Château Peyros",
           "detail": "2022 · AOC"
+        },
+        {
+          "name": "Vintage — Mas Amiel",
+          "detail": "2023 · Vin doux naturel · Bio"
         }
       ]
     },
@@ -1782,8 +1771,16 @@
       "source": "9670",
       "items": [
         {
-          "name": "Château La Croix de Mouchet",
-          "detail": "2018 · Montagne-Saint-Émilion · AOP"
+          "name": "Château Pey-Bonhomme Les-Tours",
+          "detail": "2023 · AOC · Bio"
+        },
+        {
+          "name": "L’Orangerie de Ferran",
+          "detail": "2020 · Pessac-Léognan · AOC"
+        },
+        {
+          "name": "Château Alcée — Nicolas Thienpont",
+          "detail": "2022 · Castillon Côtes de Bordeaux · AOC"
         },
         {
           "name": "Château Le Crock",
