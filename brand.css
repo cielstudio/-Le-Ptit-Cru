@@ -409,3 +409,6 @@ h1,h2,h3,h4{text-wrap:balance}
 .gift-eyebrow{margin:0 0 14px;font:500 12px/1 'DM Sans',Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
 #ateliers .aroma-game{grid-column:1/-1;max-width:none;display:grid;grid-template-columns:1fr 1.1fr;gap:9%;align-items:start}
 @media(max-width:760px){#ateliers .aroma-game{grid-template-columns:1fr;gap:14px}}
+.gift-band p{text-wrap:balance}.gift-band .gb-br{display:none}
+@media(max-width:760px){.gift-band .gb-br{display:block}.gift-band{gap:12px}}
+#ateliers .aroma-game{align-items:center}
